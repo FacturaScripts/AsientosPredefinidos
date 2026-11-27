@@ -1,0 +1,125 @@
+{
+  "base_url": "https://facturascripts.localhost/",
+  "login": true,
+  "viewport": {
+    "width": 1280,
+    "height": 800,
+    "scale": 1
+  },
+  "redact": {
+    "replace": {
+      "Distribuciones Mediterráneo": "Mi Empresa"
+    }
+  },
+  "hide": [
+    ".toast"
+  ],
+  "output_dir": "Doc/Assets/como-hacer-un-asiento-de-nomina",
+  "captures": [
+    {
+      "name": "01-nomina-generar",
+      "url": "EditAsientoPredefinido?code=1",
+      "steps": [
+        {
+          "click": "a[href=\"#Generar\"]"
+        },
+        {
+          "wait": 1200
+        },
+        {
+          "fill": "input[name=\"var_S\"]",
+          "value": "300"
+        },
+        {
+          "fill": "input[name=\"var_D\"]",
+          "value": "2000"
+        },
+        {
+          "fill": "input[name=\"var_R\"]",
+          "value": "200"
+        },
+        {
+          "fill": "input[name=\"var_L\"]",
+          "value": "1500"
+        }
+      ],
+      "highlight": [
+        {
+          "target": "input[name=\"var_A\"]",
+          "label": "1"
+        },
+        {
+          "target": "input[name=\"var_B\"]",
+          "label": "2"
+        },
+        {
+          "target": "input[name=\"var_D\"]",
+          "label": "3"
+        },
+        {
+          "target": "input[name=\"var_L\"]",
+          "label": "4"
+        },
+        {
+          "target": "input[name=\"var_R\"]",
+          "label": "5"
+        },
+        {
+          "target": "input[name=\"var_S\"]",
+          "label": "6"
+        },
+        {
+          "target": "button[name=\"action\"]",
+          "label": "7"
+        }
+      ],
+      "clip": [
+        "a[href=\"#Generar\"]",
+        "button[name=\"action\"]"
+      ]
+    },
+    {
+      "name": "02-subcuenta-empleado",
+      "url": "EditSubcuenta",
+      "steps": [
+        {
+          "fill": "input[name=\"codsubcuenta\"]",
+          "value": "465.1"
+        },
+        {
+          "fill": "input[name=\"descripcion\"]",
+          "value": "Empleado Ejemplo"
+        },
+        {
+          "select": "select[name=\"codejercicio\"]",
+          "value": "2026"
+        },
+        {
+          "wait": 2500
+        },
+        {
+          "select": "select[name=\"idcuenta\"]",
+          "value": "254"
+        }
+      ],
+      "highlight": [
+        {
+          "target": "input[name=\"codsubcuenta\"]",
+          "label": "1"
+        },
+        {
+          "target": "input[name=\"descripcion\"]",
+          "label": "2"
+        },
+        {
+          "target": "select[name=\"codejercicio\"]",
+          "label": "3"
+        },
+        {
+          "target": "select[name=\"idcuenta\"]",
+          "label": "4"
+        }
+      ]
+    }
+  ]
+}

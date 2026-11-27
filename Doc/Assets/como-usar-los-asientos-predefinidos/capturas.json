@@ -1,0 +1,214 @@
+{
+  "base_url": "https://facturascripts.localhost/",
+  "login": true,
+  "viewport": {
+    "width": 1280,
+    "height": 800,
+    "scale": 1
+  },
+  "redact": {
+    "replace": {
+      "Distribuciones Mediterráneo": "Mi Empresa"
+    }
+  },
+  "hide": [
+    ".toast"
+  ],
+  "output_dir": "Doc/Assets/como-usar-los-asientos-predefinidos",
+  "captures": [
+    {
+      "name": "01-lista-asientos-predefinidos",
+      "url": "ListAsiento",
+      "steps": [
+        {
+          "click": "a[href=\"#ListAsientoPredefinido\"]"
+        },
+        {
+          "wait": 900
+        }
+      ],
+      "highlight": [
+        {
+          "target": "a[href=\"#ListAsientoPredefinido\"]",
+          "label": "1"
+        }
+      ]
+    },
+    {
+      "name": "02-ficha-con-texto-de-ayuda",
+      "url": "EditAsientoPredefinido?code=3",
+      "highlight": [
+        {
+          "target": "textarea[name=\"textoayuda\"]"
+        }
+      ]
+    },
+    {
+      "name": "03-cuota-autonomo-generar",
+      "url": "EditAsientoPredefinido?code=3",
+      "steps": [
+        {
+          "click": "a[href=\"#Generar\"]"
+        },
+        {
+          "wait": 1200
+        },
+        {
+          "fill": "input[name=\"var_B\"]",
+          "value": "300"
+        }
+      ],
+      "highlight": [
+        {
+          "target": "input[name=\"fecha\"]",
+          "label": "1"
+        },
+        {
+          "target": "input[name=\"var_B\"]",
+          "label": "2"
+        },
+        {
+          "target": "button[name=\"action\"]",
+          "label": "3"
+        }
+      ],
+      "clip": [
+        "a[href=\"#Generar\"]",
+        "button[name=\"action\"]"
+      ]
+    },
+    {
+      "name": "04-asiento-generado",
+      "url": "EditAsientoPredefinido?code=3",
+      "steps": [
+        {
+          "click": "a[href=\"#Generar\"]"
+        },
+        {
+          "wait": 1200
+        },
+        {
+          "fill": "input[name=\"var_B\"]",
+          "value": "300"
+        },
+        {
+          "click": "button[name=\"action\"]",
+          "allow_change": true
+        },
+        {
+          "wait": 3500
+        }
+      ]
+    },
+    {
+      "name": "05-lineas",
+      "url": "EditAsientoPredefinido?code=3",
+      "steps": [
+        {
+          "click": "a[href=\"#EditAsientoPredefinidoLinea\"]"
+        },
+        {
+          "wait": 1200
+        }
+      ],
+      "highlight": [
+        {
+          "target": "input[value=\"642.A\"]",
+          "label": "1"
+        },
+        {
+          "target": "input[value=\"B\"]",
+          "label": "2"
+        }
+      ],
+      "clip": [
+        "a[href=\"#Generar\"]",
+        "#EditAsientoPredefinidoLinea"
+      ]
+    },
+    {
+      "name": "06-lineas-formula-z",
+      "url": "EditAsientoPredefinido?code=195",
+      "steps": [
+        {
+          "click": "a[href=\"#EditAsientoPredefinidoLinea\"]"
+        },
+        {
+          "wait": 1200
+        }
+      ],
+      "highlight": [
+        {
+          "target": "input[value=\"B*0.21\"]",
+          "label": "1"
+        },
+        {
+          "target": "input[value=\"Z\"]",
+          "label": "2"
+        }
+      ],
+      "clip": [
+        "a[href=\"#Generar\"]",
+        "#EditAsientoPredefinidoLinea"
+      ]
+    },
+    {
+      "name": "07-variables",
+      "url": "EditAsientoPredefinido?code=3",
+      "steps": [
+        {
+          "click": "a[href=\"#EditAsientoPredefinidoVariable\"]"
+        },
+        {
+          "wait": 1200
+        }
+      ],
+      "highlight": [
+        {
+          "target": "text=Terminación de cuentas (0 = predeterminada)",
+          "label": "1"
+        }
+      ],
+      "clip": [
+        "a[href=\"#Generar\"]",
+        "#EditAsientoPredefinidoVariable"
+      ]
+    },
+    {
+      "name": "08-asientos-generados",
+      "url": "EditAsientoPredefinido?code=3",
+      "steps": [
+        {
+          "click": "a[href=\"#ListAsiento\"]"
+        },
+        {
+          "wait": 1200
+        }
+      ],
+      "highlight": [
+        {
+          "target": "a[href=\"#ListAsiento\"]",
+          "label": "1"
+        }
+      ]
+    },
+    {
+      "name": "09-boton-restaurar",
+      "url": "ListAsiento",
+      "steps": [
+        {
+          "click": "a[href=\"#ListAsientoPredefinido\"]"
+        },
+        {
+          "wait": 900
+        }
+      ],
+      "highlight": [
+        {
+          "target": "text=Restaura...",
+          "label": "1"
+        }
+      ]
+    }
+  ]
+}

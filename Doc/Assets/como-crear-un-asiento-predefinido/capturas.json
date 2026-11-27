@@ -1,0 +1,193 @@
+{
+  "base_url": "https://facturascripts.localhost/",
+  "login": true,
+  "viewport": {
+    "width": 1280,
+    "height": 800,
+    "scale": 1
+  },
+  "redact": {
+    "replace": {
+      "Distribuciones Mediterráneo": "Mi Empresa"
+    }
+  },
+  "hide": [
+    ".toast"
+  ],
+  "output_dir": "Doc/Assets/como-crear-un-asiento-predefinido",
+  "captures": [
+    {
+      "name": "01-nuevo",
+      "url": "ListAsiento",
+      "steps": [
+        {
+          "click": "a[href=\"#ListAsientoPredefinido\"]"
+        },
+        {
+          "wait": 900
+        }
+      ],
+      "highlight": [
+        {
+          "target": "a[href=\"#ListAsientoPredefinido\"]",
+          "label": "1"
+        },
+        {
+          "target": "text=Nuevo",
+          "label": "2"
+        }
+      ]
+    },
+    {
+      "name": "02-datos-asiento-predefinido",
+      "url": "EditAsientoPredefinido",
+      "steps": [
+        {
+          "fill": "input[name=\"descripcion\"]",
+          "value": "Factura alquiler oficina"
+        },
+        {
+          "fill": "input[name=\"concepto\"]",
+          "value": "Alquiler oficina {NOMBREMES} {ANYO}"
+        },
+        {
+          "fill": "textarea[name=\"textoayuda\"]",
+          "value": "Registra la factura mensual del alquiler de la oficina, con IVA y retención."
+        }
+      ],
+      "highlight": [
+        {
+          "target": "input[name=\"descripcion\"]",
+          "label": "3"
+        },
+        {
+          "target": "input[name=\"concepto\"]",
+          "label": "4"
+        },
+        {
+          "target": "textarea[name=\"textoayuda\"]",
+          "label": "5"
+        }
+      ]
+    },
+    {
+      "name": "03-seleccionar-asiento",
+      "url": "ListAsiento",
+      "steps": [
+        {
+          "click": "a[href=\"#ListAsientoPredefinido\"]"
+        },
+        {
+          "wait": 900
+        },
+        {
+          "fill": "#ListAsientoPredefinido input[name=\"query\"]",
+          "value": "alquiler oficina"
+        },
+        {
+          "eval": "document.querySelector('#ListAsientoPredefinido input[name=query]').form.submit()"
+        },
+        {
+          "wait": 1500
+        }
+      ],
+      "highlight": [
+        {
+          "target": "text=Factura alquiler oficina"
+        }
+      ]
+    },
+    {
+      "name": "04-lineas",
+      "url": "EditAsientoPredefinido?code=195",
+      "steps": [
+        {
+          "click": "a[href=\"#EditAsientoPredefinidoLinea\"]"
+        },
+        {
+          "wait": 1200
+        },
+        {
+          "click": "#EditAsientoPredefinidoLinea >> text=Añadir"
+        },
+        {
+          "wait": 800
+        }
+      ],
+      "highlight": [
+        {
+          "target": "a[href=\"#EditAsientoPredefinidoLinea\"]",
+          "label": "1"
+        },
+        {
+          "target": "#EditAsientoPredefinidoLinea >> text=Añadir",
+          "label": "2"
+        }
+      ],
+      "clip": [
+        "a[href=\"#Generar\"]",
+        "#EditAsientoPredefinidoLinea"
+      ]
+    },
+    {
+      "name": "05-variables",
+      "url": "EditAsientoPredefinido?code=195",
+      "steps": [
+        {
+          "click": "a[href=\"#EditAsientoPredefinidoVariable\"]"
+        },
+        {
+          "wait": 1200
+        }
+      ],
+      "highlight": [
+        {
+          "target": "text=Base imponible del alquiler",
+          "label": "1"
+        }
+      ],
+      "clip": [
+        "a[href=\"#Generar\"]",
+        "#EditAsientoPredefinidoVariable"
+      ]
+    },
+    {
+      "name": "06-generar",
+      "url": "EditAsientoPredefinido?code=195",
+      "steps": [
+        {
+          "click": "a[href=\"#Generar\"]"
+        },
+        {
+          "wait": 1200
+        },
+        {
+          "fill": "input[name=\"var_B\"]",
+          "value": "1000"
+        }
+      ],
+      "highlight": [
+        {
+          "target": "input[name=\"fecha\"]",
+          "label": "1"
+        },
+        {
+          "target": "input[name=\"var_A\"]",
+          "label": "2"
+        },
+        {
+          "target": "input[name=\"var_B\"]",
+          "label": "3"
+        },
+        {
+          "target": "button[name=\"action\"]",
+          "label": "4"
+        }
+      ],
+      "clip": [
+        "a[href=\"#Generar\"]",
+        "button[name=\"action\"]"
+      ]
+    }
+  ]
+}
