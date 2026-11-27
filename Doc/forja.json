@@ -7,7 +7,45 @@
             "ordernum": 1,
             "controllers": "ListAsiento,EditAsientoPredefinido",
             "visibility": true,
-            "idpublication": 2004
+            "idpublication": 2004,
+            "assets": {
+                "Assets/como-usar-los-asientos-predefinidos/01-lista-asientos-predefinidos.png": {
+                    "url": "/MyFiles/2026/11/8613_forja_22lm0da7hc_01_lista_asientos_predefinidos.png?myft=3e65ed52877ce8d0bf1b79bf20ad808f4f18ee9b57ea418190b2347c99efe962",
+                    "sha256": "5f854d7bd4d715ca4090b06394325d1ce9f8f0f7b01ca38c15842e639dc8a015"
+                },
+                "Assets/como-usar-los-asientos-predefinidos/02-ficha-con-texto-de-ayuda.png": {
+                    "url": "/MyFiles/2026/11/8614_forja_xpqs4voi3g_02_ficha_con_texto_de_ayuda.png?myft=04200cddd3bf102cb01f290ee1a65cb2dfa7b0ebfe4be79f891b06d8c53eea36",
+                    "sha256": "3bd4264fc19b86168742e88eae43964e64a0f696efa93ec97fd04b31ea037c5d"
+                },
+                "Assets/como-usar-los-asientos-predefinidos/03-cuota-autonomo-generar.png": {
+                    "url": "/MyFiles/2026/11/8615_forja_vxpwsgpssp_03_cuota_autonomo_generar.png?myft=734d82ee0db6348da89ad8a8f15246002aaf3dd868a8fb1bcdf4f39120b726c7",
+                    "sha256": "66f585943916c1ff5bebb96c699b8e8c7c8741b06cd196ce086a212a1bc506cb"
+                },
+                "Assets/como-usar-los-asientos-predefinidos/04-asiento-generado.png": {
+                    "url": "/MyFiles/2026/11/8616_forja_3lwniima0h_04_asiento_generado.png?myft=705a1729b16ad58c972470f85eb7b8a1edfa255b4c4401d24553d4589efe7f38",
+                    "sha256": "389ea596e4f3d626c91f40ee9cccd4ee38d5b905593c6219f21caf644f88a8eb"
+                },
+                "Assets/como-usar-los-asientos-predefinidos/05-lineas.png": {
+                    "url": "/MyFiles/2026/11/8617_forja_wyidivzurz_05_lineas.png?myft=8b444b12e3e0643f9efad33edac1f2bac76826de948f1ed9999d6536b2a1ab96",
+                    "sha256": "9cf5c0d8614010d9909b4b8cde14b071b6787ef9107e8442c1737eab3e6c7d08"
+                },
+                "Assets/como-usar-los-asientos-predefinidos/06-lineas-formula-z.png": {
+                    "url": "/MyFiles/2026/11/8618_forja_8h2fwhl1xu_06_lineas_formula_z.png?myft=c9ae81348c88c81e6f92bfb7739099639a56ea73928d5d32dd8fff13ebb19c3a",
+                    "sha256": "07f631d27c7ff77ce563588cc9a0024884ba2f2d1f685b4d7e617c0b8f2e76f4"
+                },
+                "Assets/como-usar-los-asientos-predefinidos/07-variables.png": {
+                    "url": "/MyFiles/2026/11/8619_forja_lfry3zmrki_07_variables.png?myft=8e2d69e738c6d099ff0cee536b19af2cbabf57e8787415632acbc1d2ec00d220",
+                    "sha256": "880264fc5a4d655ba1cabc63898532d2264a494479b69741f158f1dd8b4ea46a"
+                },
+                "Assets/como-usar-los-asientos-predefinidos/08-asientos-generados.png": {
+                    "url": "/MyFiles/2026/11/8620_forja_c7khyiykmj_08_asientos_generados.png?myft=ed235f94a84a8e480d9ca231d89cd3bba66b1c4d3e477445b0c149ed48bf7460",
+                    "sha256": "db1d8ecee727aff886b84b9c3099a19b991dda4c282c0d65147167648dcbe611"
+                },
+                "Assets/como-usar-los-asientos-predefinidos/09-boton-restaurar.png": {
+                    "url": "/MyFiles/2026/11/8621_forja_xwnoff7fsp_09_boton_restaurar.png?myft=26d1cc685b1b927beb97ffc763c9cd758820017896bdc7bb23a74e3eff8dff16",
+                    "sha256": "4cc4230d2962c3910ffb6efd16d7435de2effffb377e4401eafbc890aac70f93"
+                }
+            }
         },
         "como-crear-un-asiento-predefinido.md": {
             "title": "Cómo crear un asiento predefinido",
@@ -17,7 +55,33 @@
             "youtubeid": "Vra0Jpo-0wM",
             "controllers": "ListAsiento,EditAsientoPredefinido",
             "visibility": true,
-            "idpublication": 2692
+            "idpublication": 2692,
+            "assets": {
+                "Assets/como-crear-un-asiento-predefinido/01-nuevo.png": {
+                    "url": "/MyFiles/2026/11/8622_forja_orjkltamzj_01_nuevo.png?myft=8de23714e50fafe7d2d79aae2930a7c541d237754c6f35910deeecfdde8bd46f",
+                    "sha256": "e118a600bfd755fe43b30b0cbf2df12f05ec036e8f9a4a34d83ae3205d675b4f"
+                },
+                "Assets/como-crear-un-asiento-predefinido/02-datos-asiento-predefinido.png": {
+                    "url": "/MyFiles/2026/11/8623_forja_ngs3m2a3gb_02_datos_asiento_predefinido.png?myft=431fc42cd24ad089bbd2f917cdb8587f1a145c46e6075559b18beef19d7fff95",
+                    "sha256": "dc2bb446cf2f38ad12c842922bc7a5861c310d754b787a9918bd8ed39901e994"
+                },
+                "Assets/como-crear-un-asiento-predefinido/03-seleccionar-asiento.png": {
+                    "url": "/MyFiles/2026/11/8624_forja_q6cwgw3b0q_03_seleccionar_asiento.png?myft=7a3aa745c2c45c3dfb090fbf953e8335962f97b94413eb6f2af77938b7adf537",
+                    "sha256": "3cde3d73daf7d0f9549fd77c2df2f7c6d4c952db786f7b27a988020866a8f157"
+                },
+                "Assets/como-crear-un-asiento-predefinido/04-lineas.png": {
+                    "url": "/MyFiles/2026/11/8625_forja_ukqoyex8zs_04_lineas.png?myft=712e1594773e391b716b2d537595a8a94be645966daeda22a26ca0a5c06bb1b9",
+                    "sha256": "0beae3e95942e68dde2616fdb5e3a5601498825fa8d57ed7184c11d392c5a126"
+                },
+                "Assets/como-crear-un-asiento-predefinido/05-variables.png": {
+                    "url": "/MyFiles/2026/11/8626_forja_xy980ixppt_05_variables.png?myft=8eccfd033a6d2094a2c3d7577c29d155073cebf1a72c8ca3180c160dbbab961e",
+                    "sha256": "9fb44586bc71dd53663a3737d586be1c95c2c3014764d811750955bbf52bb558"
+                },
+                "Assets/como-crear-un-asiento-predefinido/06-generar.png": {
+                    "url": "/MyFiles/2026/11/8627_forja_sljys33cpy_06_generar.png?myft=aad1dd6fed3b364ae7daffed5f3eca9929a4791a493a509840bcd9674e384e38",
+                    "sha256": "9eb4f838383de2fa39509c4d0680db5f231c0a95c73f89be114f04c7a4461ddd"
+                }
+            }
         },
         "como-hacer-un-asiento-de-nomina.md": {
             "title": "Cómo hacer un asiento de nómina",
@@ -27,7 +91,17 @@
             "keywords": "asiento nómina,nóminas,plantilla asientos,asientos predefinidos,465,subcuenta 465,modelo 111,Contabilidad",
             "controllers": "EditAsientoPredefinido",
             "visibility": true,
-            "idpublication": 2359
+            "idpublication": 2359,
+            "assets": {
+                "Assets/como-hacer-un-asiento-de-nomina/01-nomina-generar.png": {
+                    "url": "/MyFiles/2026/11/8628_forja_xndkhx2rzv_01_nomina_generar.png?myft=bdb8a9406702f46ca4a2ef6dcd7072d4876356df6710c654e08e6e66a52e5399",
+                    "sha256": "8ed3a74359ce9525577fcbfefa15ce20fdc25f0ad079b8b25260217b9ac1f425"
+                },
+                "Assets/como-hacer-un-asiento-de-nomina/02-subcuenta-empleado.png": {
+                    "url": "/MyFiles/2026/11/8629_forja_lcjhdlhsbi_02_subcuenta_empleado.png?myft=f5a6cd7c6a34e0ea6411e5ba9bb418d8ca547630cf57be7e77877b48d6a7f94c",
+                    "sha256": "9f0eb615bedec3d403b2687b9714946ee20417169e9cd33d4b76aedd63e00e4a"
+                }
+            }
         }
     },
     "Dev": {}
