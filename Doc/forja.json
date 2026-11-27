@@ -1,0 +1,34 @@
+{
+    "User": {
+        "como-usar-los-asientos-predefinidos.md": {
+            "title": "Cómo usar los asientos predefinidos",
+            "title_short": "Guía de uso",
+            "permalink": "como-usar-los-asientos-predefinidos",
+            "ordernum": 1,
+            "controllers": "ListAsiento,EditAsientoPredefinido",
+            "visibility": true,
+            "idpublication": 2004
+        },
+        "como-crear-un-asiento-predefinido.md": {
+            "title": "Cómo crear un asiento predefinido",
+            "title_short": "Crear un asiento predefinido",
+            "permalink": "como-crear-un-asiento-predefinido",
+            "ordernum": 2,
+            "youtubeid": "Vra0Jpo-0wM",
+            "controllers": "ListAsiento,EditAsientoPredefinido",
+            "visibility": true,
+            "idpublication": 2692
+        },
+        "como-hacer-un-asiento-de-nomina.md": {
+            "title": "Cómo hacer un asiento de nómina",
+            "title_short": "Asiento de nómina",
+            "permalink": "como-hacer-un-asiento-de-nomina",
+            "ordernum": 100,
+            "keywords": "asiento nómina,nóminas,plantilla asientos,asientos predefinidos,465,subcuenta 465,modelo 111,Contabilidad",
+            "controllers": "EditAsientoPredefinido",
+            "visibility": true,
+            "idpublication": 2359
+        }
+    },
+    "Dev": {}
+}
